@@ -67,6 +67,14 @@ a:focus-visible {
   letter-spacing: -0.02em;
 }
 
+.site-logo {
+  width: 3.5rem;
+  height: 3.5rem;
+  flex-shrink: 0;
+  object-fit: cover;
+  border-radius: 0.75rem;
+}
+
 nav {
   display: flex;
   flex-wrap: wrap;
@@ -252,9 +260,25 @@ h3 {
 @media (max-width: 720px) {
   .header-inner,
   .footer-inner {
+    padding-block: 1rem;
+  }
+
+  .header-inner {
+    flex-wrap: wrap;
+  }
+
+  .header-inner nav {
+    order: 3;
+    width: 100%;
+  }
+
+  .site-logo {
+    margin-left: auto;
+  }
+
+  .footer-inner {
     align-items: flex-start;
     flex-direction: column;
-    padding-block: 1rem;
   }
 
   .card-grid {
